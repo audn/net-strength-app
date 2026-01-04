@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.heading {
+    font-family: "Georgia";
+    font-weight: 200;
+}
+
+.brand-font {
+    font-family: "RedHatDisplay-Bold";
+}
+
+/* RedHatDisplayRoman-Bold */
