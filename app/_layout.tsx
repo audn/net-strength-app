@@ -1,5 +1,6 @@
 import { Slot, SplashScreen } from "expo-router";
 import React from "react";
+import { KeyboardProvider } from "react-native-keyboard-controller";
 import "../assets/global.css";
 
 export const unstable_settings = {
@@ -9,5 +10,9 @@ export const unstable_settings = {
 export default function App() {
     SplashScreen.hideAsync();
 
-    return <Slot />;
+    return (
+        <KeyboardProvider>
+            <Slot />
+        </KeyboardProvider>
+    );
 }
